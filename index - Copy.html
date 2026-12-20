@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SSMIET-GPA CALCULATOR</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-image: url(ss.png);
+      background-size: cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 115vh;
+    }
+
+    .form-container {
+      background: #ffffff;
+      padding: 30px 40px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      width: 300px;
+    }
+
+    .form-container h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: bold;
+      color: #555;
+    }
+
+    select {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      background-color: #f9f9f9;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      background-color: #007bff;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <h2><b>GPA CALCULATOR</b></h2>
+    <form id="selectionForm">
+      <label for="year">Year</label>
+      <select id="year" name="year">
+        <option value="1st">1st Year</option>
+        <option value="2nd">2nd Year</option>
+        <option value="3rd">3rd Year</option>
+        <option value="4th">4th Year</option>
+      </select>
+
+      <label for="semester">Semester</label>
+      <select id="semester" name="semester">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+	<option value="4">4</option>
+        <option value="5">5</option>
+	<option value="6">6</option>
+        <option value="7">7</option>
+      </select>
+
+      <label for="department">Department</label>
+      <select id="department" name="department">
+        <option value="cse">CSE</option>
+        <option value="it">IT</option>
+        <option value="aids">AIDS</option>
+        <option value="cys">CYS</option>
+        <option value="csbs">CSBS</option>
+        <option value="aiml">AIML</option>
+        <option value="ece">ECE</option>
+        <option value="eee">EEE</option>
+        <option value="civil">Civil</option>
+        <option value="mech">Mechanical</option>
+      </select>
+
+      <button type="button" onclick="redirectToGPA()">Submit</button>
+    </form>
+  </div>
+
+  <script>
+    function redirectToGPA() {
+      const semester = document.getElementById("semester").value;
+      const department = document.getElementById("department").value;
+
+      if (semester === "3" && department === "cse") {
+        // Redirect to the GPA calculator page
+        window.open('cse3.html', '_blank');
+      }else if (semester === "2" && department === "it"){
+        window.open('it2.html', '_blank');
+  }else if (semester === "2" && department === "cse"){
+        window.open('it2.html', '_blank');
+  }else if (semester === "2" && department === "cys"){
+        window.open('it2.html', '_blank');
+  }else if (semester === "2" && department === "aiml"){
+        window.open('it2.html', '_blank');
+  }else if (semester === "2" && department === "aids"){
+        window.open('aids2.html', '_blank');
+  }else if (semester === "2" && department === "csbs"){
+        window.open('aids2.html', '_blank');
+  }else if (semester === "2" && department === "ece"){
+        window.open('ece2.html', '_blank');
+  }else if (semester === "2" && department === "eee"){
+        window.open('eee2.html', '_blank');
+  }else if (semester === "2" && department === "mech"){
+        window.open('mech2.html', '_blank');
+  }else if (semester === "2" && department === "civil"){
+        window.open('civil2.html', '_blank');
+  }else if (semester === "3" && department === "it"){
+        window.open('it3.html', '_blank');
+  }else if (semester === "3" && department === "cys"){
+        window.open('it3.html', '_blank');
+  }else if (semester === "3" && department === "ece"){
+        window.open('ece3.html', '_blank');
+  }else if (semester === "3" && department === "csbs"){
+        window.open('csbs3.html', '_blank');
+  }else if (semester === "3" && department === "aids"){
+        window.open('aids3.html', '_blank');
+  }else if (semester === "3" && department === "eee"){
+        window.open('eee3.html', '_blank');
+  }else if (semester === "3" && department === "mech"){
+        window.open('mech3.html', '_blank');
+  }else if (semester === "3" && department === "civil"){
+        window.open('civil3.html', '_blank');
+  }else if (semester === "4" && department === "civil"){
+        window.open('civil4.html', '_blank');
+  }else if (semester === "4" && department === "aids"){
+        window.open('aids4.html', '_blank');
+  }else if (semester === "4" && department === "it"){
+        window.open('it4.html', '_blank');
+  }else if (semester === "4" && department === "cse"){
+        window.open('cse4.html', '_blank');
+  }else if (semester === "4" && department === "cys"){
+        window.open('cys4.html', '_blank');
+  }else if (semester === "4" && department === "csbs"){
+        window.open('csbs4.html', '_blank');
+  }else if (semester === "4" && department === "mech"){
+        window.open('mech4.html', '_blank');
+  }else if (semester === "4" && department === "eee"){
+        window.open('eee4.html', '_blank');
+  }else if (semester === "4" && department === "ece"){
+        window.open('ece4.html', '_blank');
+  }else if (semester === "5" && department === "aids"){
+        window.open('aids5.html', '_blank');
+  }else if (semester === "5" && department === "cse"){
+        window.open('cse5.html', '_blank');
+  }else if (semester === "5" && department === "ece"){
+        window.open('ece5.html', '_blank');
+  }else if (semester === "5" && department === "mech"){
+        window.open('mech5.html', '_blank');
+  }else if (semester === "5" && department === "csbs"){
+        window.open('csbs5.html', '_blank');
+  }else if (semester === "5" && department === "eee"){
+        window.open('eee5.html', '_blank');
+  }else if (semester === "6" && department === "aids"){
+        window.open('aids6.html', '_blank');
+  }else if (semester === "6" && department === "cse"){
+        window.open('cse6.html', '_blank');
+  }else if (semester === "6" && department === "ece"){
+        window.open('ece6.html', '_blank');
+  }else if (semester === "6" && department === "mech"){
+        window.open('mech6.html', '_blank');
+  }else if (semester === "6" && department === "csbs"){
+        window.open('csbs6.html', '_blank');
+  }else if (semester === "6" && department === "eee"){
+        window.open('eee6.html', '_blank');
+  }else if (semester === "1"){
+        window.open('firstyear.html', '_blank');
+  }else if (semester === "7" && department === "cse"){
+        window.open('cse7.html', '_blank');
+  }else if (semester === "7" && department === "ece"){
+        window.open('ece7.html', '_blank');
+  }else if (semester === "7" && department === "eee"){
+        window.open('eee7.html', '_blank');
+  }else if (semester === "7" && department === "civil"){
+        window.open('civil7.html', '_blank');
+  }else if (semester === "7" && department === "mech"){
+        window.open('mech7.html', '_blank');
+  }else {
+        alert('Form not available for the selected combination!');
+      }
+    }
+  </script>
+</body>
